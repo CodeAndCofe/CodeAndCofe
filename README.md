@@ -26,6 +26,7 @@ Currently focused on modern JavaScript/TypeScript (e.g., React/Next.js + Node) a
 ### Backend
 ![Node.js](https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![Express.js](https://img.shields.io/badge/Express.js-0B1220?style=for-the-badge&logo=express&logoColor=white)
+![Fastify.js](https://img.shields.io/badge/Fastify.js-0B1220?style=for-the-badge&logo=fastify&logoColor=white)
 
 ### Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
