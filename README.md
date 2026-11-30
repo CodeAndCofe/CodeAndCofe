@@ -4,8 +4,8 @@
 CS student building clean, reliable web apps. I also write C/C++, so I know what runs under the framework.
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=white)](https://adil-ferryat.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2)]([https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/adil-ferryat-90a931297/))
+[![Email](https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:adilprogrammer73@gmail.com)
  
 🎯 **Open to:** internships and junior full‑stack roles
  
